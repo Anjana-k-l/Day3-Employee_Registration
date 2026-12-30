@@ -118,6 +118,7 @@ Day3-Employee-Registration/
 └── .gitignore
 ```
 
+
 ## How to Run the Project
 
 ### Prerequisites
@@ -132,13 +133,13 @@ Day3-Employee-Registration/
 **Step 1: Clone the Repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Anjana-k-l/Day3-Employee_Registration.git
 ```
 
 **Step 2: Navigate to the Project Folder**
 
 ```bash
-cd Day3-Employee-Registration
+cd Day3-Employee_Registration
 ```
 
 **Step 3: Open the Project**
